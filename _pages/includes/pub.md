@@ -21,16 +21,12 @@
   **Jiajun Liu**, Peng Wang, Ziyu Shang, Chenxiao Wu.
 
 ## Co-Author Papers
-
-
 - [ACL 2026] **Exploring Layer Activation Dynamic of CoT via Knowledge Probe.** [[paper](https://aclanthology.org/2026.acl-long.542/)] \\
   Chuanxin Zhang, **Jiajun Liu**, Yao He, Wenjun Ke, Peng Wang, Yankun Le, Sirui Liu, Zhaoyu Yang.
 - [ACL 2026] **Capability Decomposition for Unified Information Extraction via Hierarchical Mixture-of-Experts.** [[paper](https://aclanthology.org/2026.acl-long.561/)] \\
   Jing Zhou, Peng Wang, Wenjun Ke, **Jiajun Liu**, Yao He.
 - [ACL 2026] **On the Role of Discriminative Models in Generative Relation Extraction.** [[paper](https://aclanthology.org/2026.acl-long.2093/)] \\
   Guozheng Li, Peng Wang, Zijie Xu, Jing Zhou, **Jiajun Liu**, Ziyu Shang.
-- [ACL 2026 Findings] **From Outcome to Process: Optimizing MoE Load Balancing with MCTS.** [[paper](https://aclanthology.org/2026.findings-acl.1440/)] \\
-  Wenjun Ke, Hengyuan Xu, Ziyu Shang, Yao He, Jiahao Wang, Zijie Xu, Peng Wang, Yuhang Lou, **Jiajun Liu**.
 - [IJCAI 2025] **Can Large Models Teach Student Models to Solve Mathematical Problems Like Human Beings? A Reasoning Distillation Method via Multi-LoRA Interaction.** [[paper](https://arxiv.org/abs/2508.13037)]
   [[code](https://github.com/Xinhe-Li/LoRID)] \\
   Xinhe Li, **Jiajun Liu**, Peng Wang.
@@ -40,12 +36,8 @@
   Ziyu Shang, Jianghan Liu, Zhizhao Luo, Peng Wang, Wenjun Ke, **Jiajun Liu**, Zijie Xu, Guozheng Li.
 - [ACL 2025, Oral] **LLM-Guided Semantic-Aware Clustering for Topic Modeling.** [[paper](https://aclanthology.org/2025.acl-long.902/)] \\
   Jianghan Liu, Ziyu Shang, Wenjun Ke, Peng Wang, Zhizhao Luo, **Jiajun Liu**, Guozheng Li, Yining Li.
-- [ACL 2025 Findings] **On the Consistency of Commonsense in Large Language Models.** [[paper](https://aclanthology.org/2025.findings-acl.834/)] \\
-  Guozheng Li, Peng Wang, Wenjun Ke, Zijie Xu, **Jiajun Liu**, Ziyu Shang.
 - [NeurIPS 2024] **Unveiling LoRA Intrinsic Ranks via Salience Analysis.** \\
   Wenjun Ke, Jiahao Wang, Peng Wang, **Jiajun Liu**, Dong Nie, Guozheng Li, Yining Li.
-- [ACL 2024 Findings] **Boosting Textural NER with Synthetic Image and Instructive Alignment.** [[paper](https://aclanthology.org/2024.findings-acl.74.pdf)] \\
-  Jiahao Wang, Wenjun Ke, Peng Wang, Hang Zhang, Dong Nie, **Jiajun Liu**, Guozheng Li, Ziyu Shang
 - [IJCAI 2024] **Domain-Hierarchy Adaptation via Chain of Iterative Reasoning for Few-shot Hierarchical Text Classification.**[[paper](https://www.ijcai.org/proceedings/2024/0698.pdf)] \\
   Ke Ji, Peng Wang, Wenjun Ke, Guozheng Li, **Jiajun Liu**, Jingsheng Gao, Ziyu Shang
 - [IJCAI 2024] **Meta In-Context Learning Makes Large Language Models Better Zero and Few-Shot Relation Extractors.** [[paper](https://www.ijcai.org/proceedings/2024/0702.pdf)] \\
